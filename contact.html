@@ -40,7 +40,7 @@
 
     <section class="section">
         <div class="container content-narrow">
-            <form id="appointment-form" class="contact-form" action="https://formspree.io/f/xeaepqjo" method="POST">
+            <form id="appointment-form" class="contact-form" action="https://formspree.io/f/xeaepqjo" method="POST" enctype="multipart/form-data">
                 <div class="form-row">
                     <div class="form-group">
                         <label for="name">Full Name *</label>
@@ -112,6 +112,29 @@
         rows="5"
         required
         placeholder="Tell me about your design idea, any references, colors, style preferences, and anything else I should know."></textarea>
+</div>
+
+<div class="form-group">
+    <label for="area-photo">Photo of the Tattoo Area (optional)</label>
+    <input
+        type="file"
+        id="area-photo"
+        name="area_photo"
+        accept="image/*"
+        aria-describedby="area-photo-hint">
+    <p class="form-hint" id="area-photo-hint">A clear photo of the area you’d like tattooed helps with placement and sizing.</p>
+</div>
+
+<div class="form-group">
+    <label for="reference-images">Reference Images (optional)</label>
+    <input
+        type="file"
+        id="reference-images"
+        name="reference_images"
+        accept="image/*"
+        multiple
+        aria-describedby="reference-images-hint">
+    <p class="form-hint" id="reference-images-hint">Choose one or more images that show the style, subject, or details you have in mind.</p>
 </div>
 
 <div class="form-row">
